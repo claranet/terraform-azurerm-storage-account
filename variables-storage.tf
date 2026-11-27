@@ -28,6 +28,17 @@ variable "account_replication_type" {
   nullable    = false
 }
 
+variable "large_file_share_enabled" {
+  description = "Are large file shares enabled? Defaults to `true` for `FileStorage` and `StorageV2` accounts, `false` otherwise. Set it to `false` to keep large file shares disabled, e.g. on an existing geo-redundant (`GRS`, `GZRS`) account where they are disabled today."
+  type        = bool
+  default     = null
+
+  validation {
+    condition     = var.large_file_share_enabled != true || contains(["FileStorage", "StorageV2"], var.account_kind)
+    error_message = "`large_file_share_enabled` can only be `true` with `account_kind` set to `FileStorage` or `StorageV2`."
+  }
+}
+
 variable "https_traffic_only_enabled" {
   description = "Boolean flag which forces HTTPS if enabled."
   type        = bool
