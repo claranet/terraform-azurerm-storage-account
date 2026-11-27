@@ -1,3 +1,25 @@
+## 9.1.0 (2026-11-27)
+
+### Features
+
+* ✨ add the `large_file_share_enabled` variable b89793c
+
+### Continuous Integration
+
+* **release:** drop semantic-release-slack-bot, the receiver posts releases 215537f
+
+### Miscellaneous Chores
+
+* **deps:** ⬆️ update tools 🔗 d11d47e
+* **deps:** update dependency opentofu to v1.13.0 3243ac1
+* **deps:** update dependency opentofu to v1.13.1 ea48b1f
+* **deps:** update dependency opentofu to v1.13.2 66f9cce
+* **deps:** update dependency opentofu to v1.13.9 2ec0f92
+* **deps:** update dependency terraform-docs to v0.25.1 c55d4fd
+* **deps:** update dependency tflint to v0.65.0 6274166
+* **deps:** update dependency tflint to v0.66.0 e272654
+* **deps:** update pre-commit hook crate-ci/committed to v1.1.12 bab95aa
+
 ## 9.0.0 (2026-08-19)
 
 ### ⚠ BREAKING CHANGES
